@@ -9,7 +9,6 @@
 #include <sys/wait.h>
 #include <unistd.h>
 
-/* Partie 1 - Achraf Marouane : signaux, historique et commandes intégrées. */
 
 int termine;
 int dernier_code;
