@@ -4,6 +4,22 @@ Made by Achraf Marouane, ELMECHRAFI Noamane, NEJMI Mouad, and DALLALI Meriem.
 
 OCSH lit une commande, la lance puis affiche de nouveau le prompt `ocsh>`. Le projet utilise GCC et les fonctions POSIX vues en travaux pratiques, dont `fork()`, `execvp()`, `waitpid()`, `pipe()` et `dup2()`.
 
+## Vidéo de présentation
+
+[Voir la présentation et la démonstration d’OCSH](OCSH_presentation.mp4)
+
+| Temps | Contenu |
+|---|---|
+| 0:00 | Introduction |
+| 0:20 | Qu’est-ce qu’un shell ? |
+| 0:50 | Organisation du projet |
+| 1:15 | Partie 1 — Les signaux |
+| 1:50 | Partie 2 — Les commandes intégrées |
+| 2:25 | Partie 3 — Redirections et pipes |
+| 3:10 | Partie 4 — Terminal et boucle principale |
+| 3:45 | Démonstration |
+| 4:35 | Conclusion |
+
 ## Compiler et lancer
 
 Se placer dans le dossier du projet depuis un terminal Linux ou Ubuntu sous WSL. Sur Debian ou Ubuntu, le paquet `build-essential` fournit GCC et Make.
